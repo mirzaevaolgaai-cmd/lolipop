@@ -129,6 +129,8 @@
   .consult-grid{display:grid;grid-template-columns:1fr 1.3fr;gap:60px;align-items:center;margin-top:50px}
   .ph.tall{aspect-ratio:4/5}
   .ph.room{aspect-ratio:4/3;margin-top:30px}
+  .map{margin-top:30px;aspect-ratio:4/3;background:var(--card);border:1px solid var(--line)}
+  .map iframe{width:100%;height:100%;border:0;display:block;filter:sepia(.25) saturate(.85)}
   .ph.faq-img{aspect-ratio:21/8;max-width:1000px;margin:40px auto 0}
   .steps{display:grid;grid-template-columns:1fr 1fr;gap:36px 32px}
   .step b{font-family:var(--serif);font-weight:300;font-size:48px;color:var(--accent);line-height:1}
@@ -341,10 +343,13 @@
       <p>Оставьте заявку — мы перезвоним в течение 30 минут в рабочее время, подтвердим удобное время и ответим на вопросы.</p>
       <ul class="contacts">
         <li><small>Телефон</small><a href="tel:+998997291117">+998 (99) 729-11-17</a></li>
-        <li><small>Адрес</small><span>Клиника Norain Estet<br>г. Ташкент, ул. Паркентская, 131</span></li>
+        <li><small>Адрес</small><a href="https://yandex.uz/maps/?text=%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%9F%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20131" target="_blank" rel="noopener">Клиника Norain Estet<br>г. Ташкент, ул. Паркентская, 131 <span style="color:var(--accent-dark)">↗</span></a></li>
         <li><small>Часы</small><span>Ежедневно, 10:00 — 21:00</span></li>
         <li><small>Мессенджеры</small><span><a href="https://wa.me/998997291117" target="_blank" rel="noopener">WhatsApp</a> · <a href="https://t.me/+998997291117" target="_blank" rel="noopener">Telegram</a> · <a href="https://t.imem.me/olgamirtattoouz?inv=KKuPoDFXbDol0qXy" target="_blank" rel="noopener">Telegram-канал</a> · <a href="#">Instagram</a></span></li>
       </ul>
+      <div class="map">
+        <iframe src="https://yandex.uz/map-widget/v1/?mode=search&amp;text=%D0%A2%D0%B0%D1%88%D0%BA%D0%B5%D0%BD%D1%82%2C%20%D0%9F%D0%B0%D1%80%D0%BA%D0%B5%D0%BD%D1%82%D1%81%D0%BA%D0%B0%D1%8F%20%D1%83%D0%BB%D0%B8%D1%86%D0%B0%2C%20131&amp;z=16" title="Olga Mir Clinic на Яндекс Картах" loading="lazy" allowfullscreen></iframe>
+      </div>
       <div class="ph room" style="background-image:url('img/room.jpg'),linear-gradient(135deg,#efe3d8,#cbb29e)"></div>
     </div>
     <div class="reveal">
